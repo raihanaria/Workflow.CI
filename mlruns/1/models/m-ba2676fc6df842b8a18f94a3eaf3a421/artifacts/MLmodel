@@ -1,0 +1,44 @@
+artifact_path: file:D:/garapan python/dicoding/Proyek MLS/Membangun_model/mlruns/1/models/m-ba2676fc6df842b8a18f94a3eaf3a421/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.13.0
+model_id: m-ba2676fc6df842b8a18f94a3eaf3a421
+model_size_bytes: 436286
+model_uuid: m-ba2676fc6df842b8a18f94a3eaf3a421
+prompts: null
+run_id: aca81bb4688541eab5162b2c6f2253da
+signature:
+  inputs: '[{"type": "double", "name": "Age", "required": true}, {"type": "double",
+    "name": "Gender", "required": true}, {"type": "double", "name": "Blood Pressure",
+    "required": true}, {"type": "double", "name": "Cholesterol Level", "required":
+    true}, {"type": "double", "name": "Exercise Habits", "required": true}, {"type":
+    "double", "name": "Smoking", "required": true}, {"type": "double", "name": "Family
+    Heart Disease", "required": true}, {"type": "double", "name": "Diabetes", "required":
+    true}, {"type": "double", "name": "BMI", "required": true}, {"type": "double",
+    "name": "High Blood Pressure", "required": true}, {"type": "double", "name": "Low
+    HDL Cholesterol", "required": true}, {"type": "double", "name": "High LDL Cholesterol",
+    "required": true}, {"type": "double", "name": "Alcohol Consumption", "required":
+    true}, {"type": "double", "name": "Stress Level", "required": true}, {"type":
+    "double", "name": "Sleep Hours", "required": true}, {"type": "double", "name":
+    "Sugar Consumption", "required": true}, {"type": "double", "name": "Triglyceride
+    Level", "required": true}, {"type": "double", "name": "Fasting Blood Sugar", "required":
+    true}, {"type": "double", "name": "CRP Level", "required": true}, {"type": "double",
+    "name": "Homocysteine Level", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-06-05 07:56:19.706080'

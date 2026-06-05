@@ -1,0 +1,23 @@
+artifact_path: file:D:/garapan python/dicoding/Proyek MLS/Membangun_model/mlruns/1/models/m-6a3efb2f29934b80b1e3571b96a1320b/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.13.0
+model_id: m-6a3efb2f29934b80b1e3571b96a1320b
+model_size_bytes: 436338
+model_uuid: m-6a3efb2f29934b80b1e3571b96a1320b
+prompts: null
+run_id: fc9ff6acb198426799efb0e269f810fb
+utc_time_created: '2026-06-05 07:58:16.738745'
